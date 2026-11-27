@@ -1,0 +1,6 @@
+{
+  "name": "Sohbet",
+  "description": "Liquid Glass tasarımlı, çevrimdışı mesaj destekli modern sohbet uygulaması.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
